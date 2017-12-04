@@ -22,7 +22,7 @@ Dans l’exemple qui est souvent utilisé pour parler de ce sujet, TheDAO :
 * Ils avaient anticipé 27 jours de carence pour retirer les fonds, qui permettait d’avoir une fenêtre dans le temps pour permettre une correction en cas de problème. C’est ce qui a permis d’éviter que la personne qui a exploité le bug puisse retirer l’argent de son compte.
 * L’entreprise était en Allemagne (juridiction choisie pour limiter les risques en cas de problème justement)
 * Une transparence sur les montages juridiques était en place.
-*Le code avait été audité par une entreprise au Canada.
+* Le code avait été audité par une entreprise au Canada.
  
 Un autre exemple récent : le hack de Parity.
 Dans ce cas, un 1er bug avait été corrigé, mais la correction de ce code a ouvert d’autres risques.
@@ -74,6 +74,3 @@ La question sur le fond est celle de la gouvernance des algorithmes.
  
 La structure qui porte le produit ou le service est en général celle qui porte la gouvernance.
 Il y a un manque de maturité sur le sujet dans le domaine de la blockchain.
- 
-
-
