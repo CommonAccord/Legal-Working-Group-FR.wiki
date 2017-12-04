@@ -1,4 +1,4 @@
-Legal Working Group – notes de la discussion du 28 novembre 2017
+[Legal Working Group](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki) – notes de la discussion du 28 novembre 2017
 
 Question : en cas de dysfonctionnements vers qui se tourner ?
 
