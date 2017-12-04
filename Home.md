@@ -17,7 +17,7 @@
 
 #### Questions liees a la gouvernance: 
 
-1. en cas de [dysfonctionnement](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki/Dysfonctionnements), vers qui se tourner (question intéressant également nos superviseurs AMF et ACPR) ? 
+1. en cas de [dysfonctionnement], vers qui se tourner (question intéressant également nos superviseurs AMF et ACPR) ? 
 1. Quid de la gouvernance des blockchain publiques?
 1. quid du minage (responsabilité, auditabilté)
 1. quid de la compatibilité de la BC avec le RGPD (notamment les droit d'oubli, d'accès.....)
