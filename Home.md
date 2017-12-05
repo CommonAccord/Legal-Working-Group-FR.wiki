@@ -25,10 +25,4 @@
 1. Application de la directive NIS etc..... 
 1. Participer à une BC publique donne-t-il naissance à une société créée de fait ?
 
-#### Sur l’organisation du groupe:
-
-1. Est-ce qu’il y a des besoins de formation Blockchain pour les personnes qui participent a cette liste?
-1. Est-ce qu’il y a un interet pour une formation au langage Cmacc? (qui permet de coder des documens juridiques)
-1. Est-ce qu’il est souhaitable d’integrer des representants de filiales europeennes (pour ne pas rester dans un contexte franco-francais)?
-1. Est-ce qu’il est interessant d’inclure Assas Legal Innovation a ces discussions?
 
