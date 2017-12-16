@@ -1,7 +1,7 @@
-# Legal Working Group - Minage - responsabilité, auditabilité
-Notes de la discussion du 12/12/2017
+## Minage - responsabilité, auditabilité
+[Legal Working Group](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki) - notes de la discussion du 12/12/2017
 
-## Aspect géopolitique / gouvernance
+### Aspect géopolitique / gouvernance
 
 En matière de minage, les problèmes sont à priori l’influence des mineurs dans le système de gouvernance (ils décident s’ils participent ou pas).  Notamment il y a eu des questions de géopolitique puisque le nombre de mineurs chinois est très important, et c’est donc posé la question d’avoir du minage fait par les gouvernements pour garantir un certain équilibre
 
@@ -13,7 +13,7 @@ Proof-of-stake c’est plutôt la notion de faire miner les blocs par des tiers 
 
 A chaque fois on retombe sur les enjeux de qui sont les mineurs et quelles sont leurs responsabilités. 
 
-## Aspect juridique / règlementaire
+### Aspect juridique / règlementaire
 
 On décrit d’un point de vue technique la blockchain et les smart contracts, mais il est difficile après de qualifier.
 
