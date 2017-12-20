@@ -26,7 +26,7 @@ Et avec la notion de gouvernance, on voit apparaitre la notion de controle : com
 
 Pour avancer sur ce sujet il faudrait organiser un débat qui prendrait en compte l'aspect théorique avec des juristes, et les retours de terrain avec les gens qui ont mis en place les projets et qui ont appris sur le tas.
 
-** idee a creuser ** : organiser une conference sur la gouvernance
+**idee a creuser** : organiser une conference sur la gouvernance
 
 ### Quelques elements de reflexion:
 
@@ -54,7 +54,7 @@ Le montant des fees est un element important. Sur ce sujet il va falloir re-appr
 
 #### Criteres a definir
 
-En fait il faudrait pouvoir tester une gouvernance contre des critères pre-definis, les 10 ou 15 questions qui donnent une idee de ce que vaut la gouvernance sur une blockchain donnée.
+En fait **il faudrait pouvoir tester une gouvernance contre des critères pre-definis**, les 10 ou 15 questions qui donnent une idee de ce que vaut la gouvernance sur une blockchain donnée.
 
 #### Controle
 
