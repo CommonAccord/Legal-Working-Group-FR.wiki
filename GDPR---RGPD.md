@@ -26,7 +26,7 @@ Du coup il y a plutôt responsabilité partagée des participants de la blockcha
 Si il y a sous-traitant, alors il faut un contrat, mais si c’est le cas qui signe le contrat ?
 
 Si on parle de coresponsabilité, il faut aussi un contrat qui serait plutôt du type BCR (binding corporate rules)
-Par exemple des conditions générales d’utilisation que les participants signent quand ils rejoignent la communauté.
+Par exemple des **conditions générales d’utilisation** que les participants signent quand ils rejoignent la communauté.
 
 Il faut aussi prendre en compte la différence entre une blockchain privée vs. publique.
 
