@@ -14,7 +14,7 @@ Exemples de cette situation :
  
 L’intention du programme est la clause opérationnelle qui décrit le processus dans le contrat (contrat en langage naturel).
  
-Il est possible que la gouvernance du contrat lui-même puisse suffire à fournir l’équivalent d’un CGU pour le smart contract si le contrat est conçu dès le départ pour prendre en compte l’automatisation des clauses opérationnelles.
+Il est possible que la gouvernance du contrat lui-même puisse suffire à fournir l’équivalent d’un **CGU pour le smart contract** si le contrat est conçu dès le départ pour prendre en compte l’automatisation des clauses opérationnelles.
  
 Au-delà du smart contract lui-même, la personne morale qui édite le smart-contract est un facteur important.
  
