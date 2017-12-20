@@ -20,8 +20,8 @@
 1. [Dysfonctionnement](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki/Dysfonctionnements) : vers qui se tourner (question intéressant également nos superviseurs AMF et ACPR)? 
 1. [Gouvernance des blockchains publiques](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki/Gouvernance-des-blockchains-publiques)
 1. Gouvernance des Smart Contracts
-1. Minage (responsabilité, auditabilté)
-1. Compatibilité de la BC avec le RGPD (notamment les droit d'oubli, d'accès.....)
+1. [Minage (responsabilité, auditabilté)](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki/Minage)
+1. [Compatibilité de la BC avec le RGPD (notamment les droit d'oubli, d'accès.....)](https://github.com/CommonAccord/Legal-Working-Group-FR/wiki/GDPR---RGPD)
 1. Application de la directive NIS etc..... 
 1. Participer à une BC publique donne-t-il naissance à une société créée de fait ?
 
