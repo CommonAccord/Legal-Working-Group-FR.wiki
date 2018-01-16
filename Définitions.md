@@ -16,28 +16,3 @@ Il était ressorti des discussions de décembre que nous pourrions regarder les 
 
 Ce qui a été retenu est de faire un lexique pour définir les acteurs de l’écosystème blockchain.
 Les définitions qui existent sont très techniques et il serait intéressant de faire des définitions en termes juridiques. Le lexique permettrait d’établir une bonne base de travail pour les autres sujets.
-
-## Lexique
-
-### Blockchain : 
-Dispositif de transfert d’enregistrement électronique partagé selon un protocole qui identifie les règles de fonctionnement et les usages, avec des prérequis.
-
-### Oracle : 
-Source d’information certifiée, entre autre qui capture des évènements qui permettront de déclencher des transactions via des Smart Contracts
-
-### Smart contract : 
-Programme informatique qui exécute une transaction sous condition d’un évènement déterminé de manière objective et reçu via un canal certifié.
-Un Smart Contract manipule des données qui viendront de saisies et données qui viendront de sources officielles
-
-### Mineurs : 
-
-### Utilisateurs / participants :
-Sur une blockchain publique – ensemble des acteurs de la blockchain
-Sur une blockchain privée – ensembles des acteurs qui ne sont des administrateurs
-Un participant peut être un partie contractante dans un smart contract. Soit en direct soit au travers d’un organisme.
-
-### Administrateur blockchain privee :
-A définir
-
-### Concepteur d’une blockchain : 
-Concepteur du protocole blockchain, mais il y a aussi des notions de gouvernance qui doivent être mises en place.
