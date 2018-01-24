@@ -14,8 +14,8 @@ Par contre quoi faire si les 2 personnes sont dans la même juridiction et que l
 ## Lexique
 
 Une question qui est ressortie des discussions est celle de la définition des mineurs et du mécanisme de consensus : au delà de ce qui se fait aujourd'hui (Proof-of-Work et Proof-of-Stake) qui peuvent être décrits, la définition doit permettre d'inclure de nouveau mécanismes de validation qui pourraient émerger. Un exemple d'un nouveau mécanisme qui est en train d'être étudié est le hashgraph. 2 bons documents pour comprendre de quoi il s'agit sont disponibles ici :
-http://www.swirlds.com/downloads/SWIRLDS-TR-2016-01.pdf
-http://www.swirlds.com/downloads/SWIRLDS-TR-2016-02.pdf
+* http://www.swirlds.com/downloads/SWIRLDS-TR-2016-01.pdf
+* http://www.swirlds.com/downloads/SWIRLDS-TR-2016-02.pdf
 
 Nous avons complété quelques définitions.
 Le but est d'arriver a finir le lexique d'ici la fin du mois si c'est possible, pour que nous puissions passer au sujet suivant.
